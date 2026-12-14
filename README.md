@@ -8,6 +8,8 @@
 **Author:** Soumojit Ghosh  
 **Status:** Computationally designed; **not yet wet-lab validated**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25204253.svg)](https://doi.org/10.5281/zenodo.25204253)
+
 CRISPR-GuideDesigner is a Python/Biopython workflow for designing, ranking and evaluating SpCas9 guide RNAs for target genes. The project has now been extended beyond guide selection into a downstream experimental-design package containing cloning oligos, genotyping primers and predicted T7E1/Sanger readouts.
 
 > **Important:** All guide, oligo and primer designs in this repository are computational. None has been validated in cells or in the laboratory.
