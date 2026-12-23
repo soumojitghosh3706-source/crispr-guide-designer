@@ -893,6 +893,7 @@ The project therefore treats independent validation and explicit limitations as 
 
 - **Preprint (Preprints.org, v1):** [https://doi.org/10.20944/preprints202612.2393.v1](https://doi.org/10.20944/preprints202612.2393.v1) ([Direct page](https://www.preprints.org/manuscript/202612.2393/v1))
 - **Code & Data Archive (Zenodo):** [https://doi.org/10.5281/zenodo.25204253](https://doi.org/10.5281/zenodo.25204253)
+- **Preprint PDF (mirror, v1):** [paper/CRISPR-GuideDesigner_Preprint_v1.pdf](paper/CRISPR-GuideDesigner_Preprint_v1.pdf)
 - **Author:** Soumojit Ghosh — St. Xavier's College (Autonomous), Burdwan, The University of Burdwan | [ORCID: 0009-0007-5749-3079](https://orcid.org/0009-0007-5749-3079)
 
 ## How to Cite
