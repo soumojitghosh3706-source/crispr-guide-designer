@@ -888,3 +888,32 @@ The most important conclusion is equally important:
 > **Computational guide selection is a screening process, not experimental proof.**
 
 The project therefore treats independent validation and explicit limitations as part of the design rather than hiding them behind a single numerical score.
+
+## Preprint & Archived Data
+
+- **Preprint (Preprints.org, v1):** [https://doi.org/10.20944/preprints202612.2393.v1](https://doi.org/10.20944/preprints202612.2393.v1) ([Direct page](https://www.preprints.org/manuscript/202612.2393/v1))
+- **Code & Data Archive (Zenodo):** [https://doi.org/10.5281/zenodo.25204253](https://doi.org/10.5281/zenodo.25204253)
+- **Author:** Soumojit Ghosh — St. Xavier's College (Autonomous), Burdwan, The University of Burdwan | [ORCID: 0009-0007-5749-3079](https://orcid.org/0009-0007-5749-3079)
+
+## How to Cite
+
+> Ghosh, S. (2026). CRISPR-GuideDesigner: An End-to-End, Exon-Aware SpCas9 Guide RNA Discovery, Cross-Validation, and Wet-Lab Experimental Design Pipeline—and a Methodological Audit of BLAST-Based Off-Target Screening. *Preprints.org*. https://doi.org/10.20944/preprints202612.2393.v1
+
+**Software & Data Archive:**
+
+> Ghosh, S. (2026). *crispr-guide-designer*. Zenodo. https://doi.org/10.5281/zenodo.25204253
+
+### BibTeX
+
+```bibtex
+@article{ghosh2026crispr,
+  author  = {Ghosh, Soumojit},
+  title   = {{CRISPR-GuideDesigner}: An End-to-End, Exon-Aware {SpCas9} Guide {RNA} Discovery, Cross-Validation, and Wet-Lab Experimental Design Pipeline—and a Methodological Audit of {BLAST}-Based Off-Target Screening},
+  journal = {Preprints.org},
+  year    = {2026},
+  month   = dec,
+  doi     = {10.20944/preprints202612.2393.v1},
+  url     = {[https://www.preprints.org/manuscript/202612.2393/v1](https://www.preprints.org/manuscript/202612.2393/v1)},
+  note    = {Preprint}
+}
+```
