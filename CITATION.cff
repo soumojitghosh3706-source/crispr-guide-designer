@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software or associated data, please cite both the preprint and the Zenodo archive."
+title: "CRISPR-GuideDesigner: An End-to-End, Exon-Aware SpCas9 Guide RNA Discovery, Cross-Validation, and Wet-Lab Experimental Design Pipeline—and a Methodological Audit of BLAST-Based Off-Target Screening"
+type: software
+authors:
+  - family-names: "Ghosh"
+    given-names: "Soumojit"
+    orcid: "https://orcid.org/0009-0007-5749-3079"
+    affiliation: "St. Xavier's College (Autonomous), Burdwan, The University of Burdwan"
+repository-code: "https://github.com/soumojitghosh3706-source/crispr-guide-designer"
+url: "https://www.preprints.org/manuscript/202612.2393/v1"
+doi: "10.5281/zenodo.25204253"
+keywords:
+  - CRISPR-Cas9
+  - SpCas9
+  - guide RNA design
+  - off-target analysis
+  - CRISPOR
+  - BLAST sensitivity
+  - T7 Endonuclease I
+  - Sanger indel decomposition
+  - PIP4K2C
+  - MUTYH
+  - KRAS
+  - G6PD
+preferred-citation:
+  type: article
+  title: "CRISPR-GuideDesigner: An End-to-End, Exon-Aware SpCas9 Guide RNA Discovery, Cross-Validation, and Wet-Lab Experimental Design Pipeline—and a Methodological Audit of BLAST-Based Off-Target Screening"
+  authors:
+    - family-names: "Ghosh"
+      given-names: "Soumojit"
+      orcid: "https://orcid.org/0009-0007-5749-3079"
+      affiliation: "St. Xavier's College (Autonomous), Burdwan, The University of Burdwan"
+  journal: "Preprints.org"
+  year: 2026
+  month: 12
+  doi: "10.20944/preprints202612.2393.v1"
+  url: "https://www.preprints.org/manuscript/202612.2393/v1"
